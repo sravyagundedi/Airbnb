@@ -145,3 +145,7 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 | **G. Budget Selection** | Currency Selector, Pre-Trip Budget Forecaster Tool | `destinations.py`, `BudgetEstimatorModal.jsx` | Verified (EUR, JPY, USD, INR, etc.) |
 | **F. Release & Testing** | 33 End-to-End Pytest Tests, Vite Build, Load Test Suite | `tests/`, `loadtest.py`, `dist/` | 100% Green (33 Passed, 0 Build Errors) |
 
+
+
+##Host Link
+https://airbnb-gkstatknmqsmqyaghhnswg.streamlit.app/
