@@ -5,6 +5,7 @@
 *.key
 *.cert
 secrets/
+.streamlit/secrets.toml
 
 # Python
 __pycache__/

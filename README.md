@@ -82,6 +82,28 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
+### Option B: Deploy & Run All-in-One Using Streamlit
+
+You can run the full AI Trip War Room natively as a unified Streamlit web application (locally or deployed directly on **Streamlit Community Cloud**):
+
+```bash
+# Install root Streamlit + backend dependencies
+pip install -r requirements.txt
+
+# Launch the Streamlit app locally
+streamlit run streamlit_app.py
+```
+Open [http://localhost:8501](http://localhost:8501) in your browser.
+
+#### Deploy to Streamlit Community Cloud
+1. Push this repository to GitHub (`origin`: `https://github.com/sravyagundedi/Airbnb`).
+2. Go to [share.streamlit.io](https://share.streamlit.io) and click **New app**.
+3. Select the repository, branch `main`, and main file path `streamlit_app.py`.
+4. (Optional) Under **Advanced settings -> Secrets**, paste keys from `.streamlit/secrets.toml.example` (e.g., `LLM_API_KEY`, `JWT_SECRET`, or a hosted PostgreSQL `DATABASE_URL`).
+5. Click **Deploy!** — Streamlit Cloud installs from root `requirements.txt`, uses `.streamlit/config.toml`, auto-seeds global venues and demo users, and starts the live collaborative engine.
+
+---
+
 ## 3. Two-Browser Acceptance Walkthrough Script
 
 1. **Window 1 (Trip Leader)**:
